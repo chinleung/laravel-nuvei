@@ -4,15 +4,14 @@ namespace ChinLeung\Nuvei\Tests;
 
 use ChinLeung\Nuvei\Card;
 use Orchestra\Testbench\TestCase;
+use PHPUnit\Framework\Attributes\Test;
 
 class CardTest extends TestCase
 {
     /**
      * A card can be converted to a request payload properly.
-     *
-     * @test
-     * @return void
      */
+    #[Test]
     public function the_payload_will_be_correct(): void
     {
         $card = Card::make('4444333322221111', '1221', '345');
